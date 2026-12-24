@@ -41,16 +41,27 @@ export function person(col,{hero=false,hair=null,pants=null,shirt=null,girl=fals
  function setMouth(c){const k=Math.round(c*20)/20;if(k===mk)return;mk=k;const P=[];for(let i=0;i<=8;i++){const a=(i/8-.5)*2,x=a*.085,y=k*.055*(a*a-.5);P.push(new T.Vector3(x,y,Math.sqrt(Math.max(.01,HR*HR-x*x-(y-.14)**2))+.004))}mouth.geometry.dispose();mouth.geometry=new T.TubeGeometry(new T.CatmullRomCurve3(P),12,.012,6)}
  const limb=(parent,x,y,z,r,a,b,m1,m2,foot)=>{const A=new T.Group();A.position.set(x,y,z);parent.add(A);mesh(capsule(r,a),m1,0,0,0,A);const B=new T.Group();B.position.y=-a;A.add(B);mesh(capsule(r*.86,b),m2,0,0,0,B);if(foot){const f=mesh(rbox(.17,.11,.29,.05),sh,0,-b-.055,.055,B)}else ball(B,r*1.25,skin,0,-b-.02,0);return[A,B]};
  const aL=limb(tor,-.245,.43,0,.066,.22,.2,cl,skin),aR=limb(tor,.245,.43,0,.066,.22,.2,cl,skin),lL=limb(hip,-.11,0,0,.082,.27,.22,pt,skin,1),lR=limb(hip,.11,0,0,.082,.27,.22,pt,skin,1);
- const o={g,hip,tor,head,sw,skin,shoe(c){sh.color.set(c)},
+ // muscle: 0 = thin, 1 = strong. the shirt widens at chest and shoulders, arms and legs get thicker
+ const bp=body.geometry.attributes.position,b0=bp.array.slice(),ex=[];
+ const add=(p,m,r,x,y,z,sx,sy,sz)=>{const q=ball(p,r,m,x,y,z);q.scale.set(sx,sy,sz);q.userData={x,y,z,sx,sy,sz};q.visible=false;ex.push(q);return q};
+ for(const s of[-1,1]){const A=s>0?aR:aL;add(tor,cl,.165,s*.118,.395,.175,1.02,.6,.4);add(A[0],cl,.112,0,-.005,0,1.05,1.05,1.05);add(A[0],cl,.092,0,-.125,.03,1,1.3,1);add(A[1],skin,.066,0,-.05,0,1.05,1.3,1.05);add(tor,cl,.1,s*.13,.5,-.02,1.25,.6,.8)}
+ let mm=-1;
+ const o={g,hip,tor,head,sw,skin,
+  muscle(m){m=Math.max(0,Math.min(1,m));if(Math.abs(m-mm)<.004)return;mm=m;const S=(a,b,x)=>{x=Math.max(0,Math.min(1,(x-a)/(b-a)));return x*x*(3-2*x)};
+   for(let i=0;i<bp.count;i++){const y=b0[i*3+1],w=S(.08,.4,y),lo=1-S(.0,.2,y);bp.array[i*3]=b0[i*3]*(1-.06*(1-m)+m*(.62*w-.04*lo));bp.array[i*3+2]=b0[i*3+2]*(1-.08*(1-m)+m*.38*w)}bp.needsUpdate=true;body.geometry.computeVertexNormals();
+   for(const [L,s] of[[aL,-1],[aR,1]]){L[0].position.x=s*(.245-.012*(1-m)+.135*m);const u=.84+.78*m,f=.86+.62*m;L[0].children[0].scale.set(u,1,u);L[1].children[0].scale.set(f,1,f);L[1].children[1].scale.setScalar(1+.22*m)}
+   for(const L of[lL,lR]){const u=.9+.42*m;L[0].children[0].scale.set(u,1,u);L[1].children[0].scale.set(.92+.3*m,1,.92+.3*m)}lL[0].position.x=-.11-.03*m;lR[0].position.x=.11+.03*m;
+   const e=S(.12,1,m);ex.forEach(q=>{const d=q.userData;q.visible=m>(q.parent===tor?.3:.12);q.scale.set(d.sx*(.55+.5*e),d.sy*(.55+.5*e),d.sz*(.55+.5*e));if(q.parent===tor){q.position.x=d.x*(1+.22*e);q.position.z=d.z*(.62+.38*e)}});head.position.y=.86+.03*m},
+  flex(v=1){for(const [L,s] of[[aL,-1],[aR,1]]){L[0].rotation.set(0,0,s*(.12+1.38*v));L[1].rotation.set(0,0,s*1.95*v)}},shoe(c){sh.color.set(c)},
   face(m,talk=0,t=0){const c={happy:1,sad:-1,n:.15,sly:.6,angry:-.7,shock:-.3,tired:-.4}[m]??0;setMouth(c);const bz={happy:[.0,.02],sad:[-.35,.01],n:[0,0],sly:[.2,-.01],angry:[.45,-.03],shock:[-.2,.05],tired:[-.2,-.03]}[m]??[0,0];brow.forEach((b,i)=>{b.rotation.z=Math.PI/2+(i?1:-1)*bz[0];b.position.y=.115+bz[1]});
    const bl=((t+1.7)%3.3)<.12?.12:(m=='tired'?.55:1);eyes.forEach(e=>e.scale.y=bl*(m=='shock'?1.2:1));open.visible=talk>0;mouth.visible=!open.visible;if(talk)open.scale.set(1,.35+.75*Math.abs(Math.sin(t*15)),.3)},
   look(x,y){pup.forEach(p=>p.position.set(x*.03,y*.03,.036))},
-  arm(i,a,b=0,out=0){const L=i?aR:aL;L[0].rotation.set(-a,0,(i?1:-1)*(.12+out));L[1].rotation.x=-b},
+  arm(i,a,b=0,out=0){const L=i?aR:aL;L[0].rotation.set(-a,0,(i?1:-1)*(.12+out));L[1].rotation.set(-b,0,0)},
   leg(i,a,b=0){const L=i?lR:lL;L[0].rotation.x=-a;L[1].rotation.x=b},
   stand(t){hip.position.y=.62;hip.rotation.set(0,0,0);tor.rotation.set(0,0,0);tor.scale.set(1,1+.008*Math.sin(t*2.5),1);head.rotation.set(0,0,0);this.leg(0,0);this.leg(1,0);this.arm(0,.05,.15);this.arm(1,.05,.15)},
   run(p,s=1){for(const i of[0,1]){const q=p+(i?Math.PI:0);this.leg(i,.75*s*Math.sin(q)+.12,s*(.35+.85*Math.max(0,Math.cos(q))));this.arm(i,-.8*s*Math.sin(q),1.3*s+.1)}hip.position.y=.63+.05*s*Math.abs(Math.sin(p));tor.rotation.x=.16*s;tor.rotation.y=.12*s*Math.sin(p);head.rotation.x=-.1*s},
   walk(p){for(const i of[0,1]){const q=p+(i?Math.PI:0);this.leg(i,.42*Math.sin(q),.45*Math.max(0,Math.cos(q)));this.arm(i,-.4*Math.sin(q),.25)}hip.position.y=.615+.02*Math.abs(Math.cos(p))}};
- o.stand(0);o.face('n');return o}
+ o.muscle(hero?0:.12);o.stand(0);o.face('n');return o}
 export function scene(bg,o={}){const s=new T.Scene();s.background=new T.Color(bg);s.environment=ENV;s.environmentIntensity=o.env??.35;if(o.fog)s.fog=new T.Fog(o.fogc??bg,o.fog[0],o.fog[1]);return s}
 export function sun(s,c,i,x,y,z,size=6,m=1024){const l=new T.DirectionalLight(c,i);l.position.set(x,y,z);l.castShadow=true;l.shadow.mapSize.set(m,m);const k=l.shadow.camera;k.left=k.bottom=-size;k.right=k.top=size;k.near=.5;k.far=40;l.shadow.bias=-.0006;l.shadow.normalBias=.02;l.shadow.radius=4;s.add(l);s.add(l.target);return l}
 export function spot(s,c,i,x,y,z,tx,ty,tz,a=.6,m=1024){const l=new T.SpotLight(c,i,30,a,.6,1.6);l.position.set(x,y,z);l.target.position.set(tx,ty,tz);l.castShadow=true;l.shadow.mapSize.set(m,m);l.shadow.bias=-.0008;l.shadow.normalBias=.02;l.shadow.radius=5;s.add(l);s.add(l.target);return l}
