@@ -29,3 +29,14 @@
 - S1. "Inside your head": tiny workers run the control room behind the swirl. They panic when a crush waves, when the teacher says your name, when you remember something embarrassing at 2 am.
 - S2. "Test your brain": the viewer plays along. Name the colour, not the word (Stroop 1935); spot what changed in the room (change blindness, Rensink 1997); remember the list (Deese-Roediger-McDermott false memories). Answer near the end.
 - S3. "You vs your brain": split screen, what you planned and what your brain did: planning fallacy (Buehler 1994), five more minutes, one more episode.
+
+# "It's not just you" ideas (kind surprises; for either slot; confirm each study first)
+Pattern: name something people feel bad about, then show the friendlier true reason. Never "you will get rich", no invented promises, and no diagnosis.
+- N1. "You're not lazy. You're avoiding a feeling." - the homework monster under the desk. Procrastination as mood repair, Sirois & Pychyl 2013. End with one tiny first step.
+- N2. "Nobody understood the lesson. Nobody said it." - a whole class nodding in panic. Pluralistic ignorance, Miller & McFarland 1987.
+- N3. "Why you laugh when you're in trouble" - the Mind Swirl guy, a serious teacher, a very bad moment. Aragon et al. 2015 is related; check what is really known.
+- N4. "You felt your phone buzz. It didn't." - phantom vibrations. Drouin et al. 2012.
+- N5. "You remember his dog, not his name" - why names slip away. Baker/baker paradox, McWeeny et al. 1987.
+- N6. "The song in your head has a cure" - brain workers cannot stop the record. Chewing gum and earworms, Beaman et al. 2015.
+- N7. "You walked in and forgot why" - doorway effect, Radvansky 2011; later studies are mixed, so say so.
+- N8. "School starts before your brain does" - teenage body clocks run later. Carskadon.
