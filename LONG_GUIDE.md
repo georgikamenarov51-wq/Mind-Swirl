@@ -32,3 +32,15 @@ The Mind Swirl guy is the one with the crush, the one who meets his old bully, t
 - One open question runs to the end. Change place, pace or type of scene about every 40 s (story, experiment, viewer test, joke, chart). No recap longer than one sentence.
 - Ask to subscribe once, after the first strong reveal. The last 15 s name the next long video, with calm space on the right side for YouTube's end screen; no "thanks for watching".
 - Titles: what people search or wonder ("How to...", "Why you..."), main words first.
+
+## The first 5 minutes (most care goes here; write and check this part first)
+- 0:00-0:03 hook in action. 0:03-0:15 what is at stake and a glimpse of the best later moment. 0:15-0:40 the problem goes wrong in a funny way. No explaining before the viewer cares.
+- By 1:00 the first real, useful answer. Then a "but": it works once and fails the next time, which opens the bigger question.
+- 1:00-3:00 the strongest experiment of the video, told as a scene in which the viewer guesses the result before it is shown.
+- About 2:30 a surprise that changes what the viewer thought. About 3:30 a viewer test or choice with a 3-second countdown. About 4:30 the lowest or funniest point of the story, with the solution still open.
+- Every 20-30 s something new: place, joke, sound, close-up, chart, question. Never two explaining scenes in a row. No sentence over 18 words.
+- Do not use up everything: the best answer comes in the last quarter, and the viewer is reminded of it once around 3:00.
+- Check before rendering: read the script minute by minute and write one line on why someone would stay for the next minute. If there is no good reason, rewrite that minute. Then look at one still every 5 s of the first 5 minutes; if two neighbours look alike, change one.
+
+### Opening of the crush video (a starting point; improve it)
+0:00 His swirl spins wildly: "She's walking over. I have four seconds." 0:04 He says "Hi"... then "You too" to a question she never asked. 0:15 Freeze: "Everything I did there was wrong. A study even knows why." 0:25 His brain workers replay the scene like a football match. 1:00 First answer: he asked nothing. Second try: he asks 14 questions in a row, like the police. 1:40 The question experiment; viewer guesses which kind of question works. 2:30 Surprise: follow-up questions, not clever ones. 3:30 Viewer picks the better reply, A or B. 4:30 It finally goes well, until his friend shouts his secret across the hall. He is sure it is over (leads to the liking gap). She may be drawn as any classmate; keep it innocent.
