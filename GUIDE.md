@@ -8,7 +8,7 @@ Work on branch `videos`. `scripts/` holds the code of video 1: use it as the bas
 
 ## Each video
 1. Read POSTED.md. Pick a psychology trick that is not there. Confirm it by web search in a real study; prefer replicated findings. Skip it if the evidence is weak.
-2. Write an original 30-50 s script: hook, a small everyday story with dialogue (You + another person), the name of the effect, the real study, how to spot or resist it, a short call to follow. Exact numbers only if a source gives them. No advice for hurting, threatening, isolating, seducing or scamming people; keep it fine for teenagers.
+2. Write an original 30-50 s script: hook, a small everyday story with dialogue (You + another person), the name of the effect, the real study, how to spot or resist it, a short call to follow. Exact numbers only if a source gives them. No advice for hurting, threatening, isolating, seducing or scamming people; keep it fine for teenagers. Crush topics are fine when they are innocent and honest: be kind, be yourself, accept a no.
 3. Voices: am_michael narrator, am_puck You, others for other people. `tts.py` writes voice.wav and tl.json; run it from the working folder.
 4. New scenes every time: change place, second character, colours, props and camera. Do not just swap the text. You = yellow with red cap.
 5. 1080x1920, 30 fps, captions near y=1545. Cover picture (words of 2-5, big) as the last 14 frames, as in mind.py.

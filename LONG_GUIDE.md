@@ -11,6 +11,7 @@ Setup, voices, sources, own-material rule and safety limits: as in GUIDE.md. Wor
 - Check stills of every scene before rendering; after joining check length, sound level, sync at the start of each chapter, and a contact sheet.
 
 ## Planned questions, in this order (confirm every effect; change a chapter if the evidence is weak)
+0. FIRST: How to make your crush like you (what really works) - You and a classmate, from an awkward "hi" to a real conversation. Chapters to check: seeing each other often (mere exposure, Moreland & Beach 1992), people like those who like them (reciprocal liking), asking follow-up questions (Huang et al. 2017), sharing a little more each time (Aron 1997), liking gap (Boothby 2018). Myth chapter: playing hard to get and pickup tricks. End: you can't make anyone like you; you can give them a fair chance to know you, and a no is a no. Sweet, funny, innocent: school-age characters, no kissing, bodies or sexual hints, no jealousy games, pressure, following or lying.
 1. Why you say yes when you want to say no - one day in which everyone wants something from you: foot-in-the-door, reciprocity, conformity (Asch), guilt, how to say no kindly.
 2. Why some friendships last forever - two kids from first meeting to grown-ups: mere exposure, hours together (Hall), self-disclosure, shared laughter, reaching out again.
 3. How shops trick your brain - one trip for milk that ends with a full cart: anchoring, prices ending in 9, free samples, scarcity, defaults.

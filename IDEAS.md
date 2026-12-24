@@ -10,6 +10,8 @@
 - F7. "If you told them your most embarrassing secret" - self-disclosure. Aron 1997.
 - F8. "They like you more than you think" - liking gap. Boothby 2018.
 
+- F9. "Your crush likes this more than looks" - asking follow-up questions. Huang et al. 2017. Use it after the long crush video is out and point to that video.
+
 # Mind trick ideas (use for the 13:00 Short)
 1. Anchoring - "The first number you hear controls you": a friend sells you a used phone. Many Labs 2013.
 2. Spotlight effect - "Nobody noticed. I can prove it.": you trip in the school hallway. Gilovich 2000.
