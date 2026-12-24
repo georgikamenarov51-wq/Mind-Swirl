@@ -38,15 +38,25 @@ def person(c,x,y,s,col,t,dir=1,talk=0,mood="n",pose="idle",tall=1,tie=False,cap=
     seg(c,A[1],42,tuple(min(1,v*1.1) for v in col))
     hy=-520+br-bob; c.arc(0,hy,104,0,7); c.set_source_rgb(*col); c.fill()
     c.arc(-34,hy-40,30,0,7); c.set_source_rgba(1,1,1,.18); c.fill()
-    if cap: c.arc(0,hy-18,106,math.pi,2*math.pi); c.close_path(); c.set_source_rgb(*RED); c.fill(); box(c,20,hy-36,130,22,11,RED)
-    c.set_source_rgb(*LINE); ey=hy-2; bl=.12 if (t+x*.01)%3.1<.12 else 1
+    if cap:  # the Mind Swirl guy: his brain is a swirl (cap=True marks the hero)
+        c.save(); c.arc(0,hy,104,0,7); c.clip(); c.rectangle(-110,hy-110,220,92); c.clip(); c.set_source_rgb(*WH); c.paint()
+        for q,cc in((0,hx("7B61FF")),(math.pi,hx("FF7AC6"))):
+            for k in range(161):
+                a=k/160*5.2*math.pi+q+t*1.2; r=165*k/160; (c.move_to if k==0 else c.line_to)(r*math.cos(a),hy-58+r*math.sin(a))
+            c.set_source_rgb(*cc); c.set_line_width(16); c.set_line_cap(1); c.set_line_join(1); c.stroke()
+        c.restore(); c.set_source_rgb(*LINE); c.set_line_width(9); c.set_line_cap(1); c.move_to(-101,hy-18); c.line_to(101,hy-18); c.stroke()
+        c.arc(0,hy,104,0,7); c.stroke()
+    c.set_source_rgb(*LINE); ey=hy+(16 if cap else -2); bl=.12 if (t+x*.01)%3.1<.12 else 1
     for e in(8,62):
-        c.save(); c.translate(e,ey); c.scale(1,bl); c.arc(0,0,12,0,7); c.fill(); c.restore()
+        c.save(); c.translate(e,ey); c.scale(1,bl)
+        if cap: c.arc(0,0,20,0,7); c.set_source_rgb(*WH); c.fill_preserve(); c.set_source_rgb(*LINE); c.set_line_width(7); c.stroke(); c.arc(6,1,10,0,7); c.fill()
+        else: c.arc(0,0,12,0,7); c.fill()
+        c.restore()
     c.set_line_width(9); c.set_line_cap(1)
     if mood=="angry": c.move_to(-14,ey-38);c.line_to(22,ey-24);c.move_to(84,ey-38);c.line_to(48,ey-24);c.stroke()
     if mood=="sad": c.move_to(-10,ey-24);c.line_to(20,ey-36);c.move_to(80,ey-24);c.line_to(50,ey-36);c.stroke()
     if mood=="sly": c.move_to(-10,ey-22);c.line_to(24,ey-22);c.move_to(46,ey-40);c.line_to(80,ey-34);c.stroke()
-    my=hy+42
+    my=hy+(62 if cap else 42)
     if talk: c.save(); c.translate(36,my); c.scale(1,.35+.65*abs(math.sin(t*15))); c.arc(0,0,19,0,7); c.restore(); c.fill()
     elif mood in("angry","sad"): c.arc(36,my+16,20,1.15*math.pi,1.85*math.pi); c.stroke()
     elif mood in("happy","sly"): c.arc(36,my-14,26,.12*math.pi,.88*math.pi); c.stroke()

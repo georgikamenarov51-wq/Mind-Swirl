@@ -10,7 +10,7 @@ Work on branch `videos`. `scripts/` holds the code of video 1: use it as the bas
 1. Read POSTED.md. Pick a psychology trick that is not there. Confirm it by web search in a real study; prefer replicated findings. Skip it if the evidence is weak.
 2. Write an original 30-50 s script: hook, a small everyday story with dialogue (You + another person), the name of the effect, the real study, how to spot or resist it, a short call to follow. Exact numbers only if a source gives them. No advice for hurting, threatening, isolating, seducing or scamming people; keep it fine for teenagers. Crush topics are fine when they are innocent and honest: be kind, be yourself, accept a no.
 3. Voices: am_michael narrator, am_puck You, others for other people. `tts.py` writes voice.wav and tl.json; run it from the working folder.
-4. New scenes every time: change place, second character, colours, props and camera. Do not just swap the text. You = yellow with red cap.
+4. New scenes every time: change place, second character, colours, props and camera. Do not just swap the text. The main character is always the Mind Swirl guy.
 5. 1080x1920, 30 fps, captions near y=1545. Cover picture (words of 2-5, big) as the last 14 frames, as in mind.py.
 6. Before rendering, look at a contact sheet of stills: no overlaps, cut-off text or wrong numbers. After rendering, check length, sound and a few frames.
 7. Only own drawings, music and AI voices. No clips, songs, logos or characters of others.
@@ -38,3 +38,11 @@ Work on branch `videos`. `scripts/` holds the code of video 1: use it as the bas
 - Match the story and change it at the turning point: friendship = warm soft piano or music box, slow, a gentle rise at the kind ending; mind trick = low pulse, ticking, a short stop before the reveal; funny = bouncy plucks; "Test your brain" = quiz clock.
 - Write a real chord progression with a small melody, soft attack and some reverb, not only plain beeps. Keep it about 18-22 dB under the voice, a little louder when nobody speaks.
 - Use a different key, tempo and melody from the last videos.
+
+## The main character: the Mind Swirl guy (every Short and every long video)
+- He is the channel's logo and the owner's character: yellow body, white eyes, an open skull with a turning pink and violet swirl. Look at `hero.png`. Draw him with `person(..., YOU, ..., cap=True)` from scripts/mind.py. The old red cap is retired.
+- He is the "You" of every story and appears in the first second, in most scenes and on every cover and thumbnail. Tag him "You" the first time.
+- Keep his face and colours the same; clothes and props may change with the story (school bag, winter hat below the swirl, chef apron). At other ages, change size and props only.
+- The swirl shows his mood: slow = calm, fast = panic, stops = shock.
+- Nobody else has a swirl or is yellow. In "Inside your head" the workers live inside his swirl.
+- He can be wrong and embarrassed, but is never cruel. Never give him the owner's real name, face or private details.
