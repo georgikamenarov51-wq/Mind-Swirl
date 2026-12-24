@@ -20,3 +20,8 @@
 8. Gain/loss framing - "Same facts, opposite choice": two shop signs. Tversky & Kahneman 1981.
 9. Mere exposure - "Why that annoying song got good".
 10. Guilt-tripping - "If they say this, it's a trap": how to spot it and one calm answer.
+
+# Signature series (own ideas of this channel; use one about every third day, in either slot)
+- S1. "Inside your head": tiny workers run the control room behind the swirl. They panic when a crush waves, when the teacher says your name, when you remember something embarrassing at 2 am.
+- S2. "Test your brain": the viewer plays along. Name the colour, not the word (Stroop 1935); spot what changed in the room (change blindness, Rensink 1997); remember the list (Deese-Roediger-McDermott false memories). Answer near the end.
+- S3. "You vs your brain": split screen, what you planned and what your brain did: planning fallacy (Buehler 1994), five more minutes, one more episode.

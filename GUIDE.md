@@ -32,3 +32,9 @@ Work on branch `videos`. `scripts/` holds the code of video 1: use it as the bas
 - Relatable title pattern: name one small, oddly specific everyday moment, then promise a meaning. Warm and funny, ending on a kind point.
 - Do not overclaim: say what the study found, not "this proves they are a true friend".
 - Other channels may inspire a theme only. Never copy their titles, scripts, jokes, characters or look (for example glowing blue figures on black). Keep the Mind Swirl style.
+
+## Music
+- Always original, made in code for that video. Never use, imitate the melody of, or sample a song or another channel's audio.
+- Match the story and change it at the turning point: friendship = warm soft piano or music box, slow, a gentle rise at the kind ending; mind trick = low pulse, ticking, a short stop before the reveal; funny = bouncy plucks; "Test your brain" = quiz clock.
+- Write a real chord progression with a small melody, soft attack and some reverb, not only plain beeps. Keep it about 18-22 dB under the voice, a little louder when nobody speaks.
+- Use a different key, tempo and melody from the last videos.
