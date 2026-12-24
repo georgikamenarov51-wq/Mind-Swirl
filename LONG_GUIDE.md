@@ -25,3 +25,10 @@ B. What really happens to the kids who made fun of you? - You meet your old bull
 
 ## Main character in the planned videos
 The Mind Swirl guy is the one with the crush, the one who meets his old bully, the shopper, the witness. At the class reunion he is a former average student who meets the A student and the troublemaker. In the friendship video he is one of the two kids.
+
+## Job of the long videos: watch time
+- They come first: spend most care here. Aim for 8-9 minutes when the story carries it; a tight 6 beats a stretched 9.
+- Judge them by average minutes watched, then by views. Before writing, look at Windsor's retention data of earlier long videos (audience_watch_ratio by elapsed_video_time_ratio), find where people left and avoid that. No data yet is normal.
+- One open question runs to the end. Change place, pace or type of scene about every 40 s (story, experiment, viewer test, joke, chart). No recap longer than one sentence.
+- Ask to subscribe once, after the first strong reveal. The last 15 s name the next long video, with calm space on the right side for YouTube's end screen; no "thanks for watching".
+- Titles: what people search or wonder ("How to...", "Why you..."), main words first.

@@ -65,3 +65,10 @@ Work on branch `videos`. `scripts/` holds the code of video 1: use it as the bas
 - Honest: the video must show or answer what the picture promises. No fake numbers, fake people, red arrows at nothing, or sexual hints.
 - Shorts: people mostly swipe, so the first second matters more; still make the cover frame, with words inside the middle 80% of the height.
 - Learn: Windsor has no click rate for thumbnails. If the owner sends click-through numbers, note the lesson here in one line without the private figures.
+
+## Job of the Shorts: new subscribers
+- Judge a Short first by subscribers gained per 1,000 views, then by views (both from Windsor data).
+- Give a reason to subscribe that belongs to this video, in one short line near the reveal or at the end ("Tomorrow he tries it on his teacher. Subscribe."). Only promise what is really planned.
+- Build running stories: returning side characters, part 2 of videos that do well (a new script, not a repeat).
+- About every third Short leads into the newest long video: its own complete little story, plus one spoken line naming the long video. Say "on the channel", because links in Shorts descriptions cannot be tapped.
+- In the final message, tell the owner when a Short fits a long video, so he can set it as "Related video" in YouTube Studio.
