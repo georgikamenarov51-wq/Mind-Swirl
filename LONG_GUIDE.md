@@ -24,6 +24,13 @@ Setup, voices, sources, own-material rule and safety limits: as in GUIDE.md. Wor
 
 8. Why horoscopes feel so true - the Mind Swirl guy opens a fortune tent and everyone says "that's so me". Barnum effect (Forer 1949), confirmation bias, why it feels good, a viewer test with one text for all. Friendly to people who enjoy horoscopes; never mock them.
 
+9. What happens if you stop scrolling for 30 days? - day counter: day 1 panic, day 3 boredom, day 9 the first good idea. Real experiments: Hunt et al. 2018 (about 30 minutes a day), Allcott et al. 2020 (four weeks without Facebook), and what did NOT change. Good for New Year.
+10. Why motivation always leaves you (and what stays) - Motivation is a loud guest who parties on Monday and is gone by Thursday; Habit is a quiet flatmate. If-then plans (Gollwitzer 1999), habits took about 66 days on average with a wide range (Lally 2010), tiny first steps. Good for January.
+11. You miss half of your life - he walks through a perfect day while watching a film in his head. Mind-wandering in about 47% of moments (Killingsworth & Gilbert 2010); when daydreaming helps.
+12. One mean comment beats ten nice ones - a comment follows him home and grows. Negativity bias (Baumeister 2001), rumination, what makes it smaller.
+13. Everyone else is happier than you (they're not) - he walks behind the photos of other people. We underrate how often others feel bad, Jordan et al. 2011; social comparison.
+14. Is your brain really "fried"? - brain workers after three hours of short videos. What studies say about attention and phones, what is only a myth, a viewer focus test. No scare claims, no "dopamine detox" as fact.
+
 ## Fixed date: Sunday 3 January 2027 only (extra video; skip it in the normal order)
 B. What really happens to the kids who made fun of you? - You meet your old bully years later. Open with what we all hope ("they'll end up poor"), then the honest surprise. Do not claim that bullies end up poor: Del Bono et al. 2024 (Essex, about 7,000 people born 1970) linked conduct problems at 10, bullying included, to nearly 4% higher pay at 46; Wolke et al. 2013 found pure bullies not worse off after adjusting for background, while victims and those who were both had higher risks. Explain: correlation, small effect, average, not a reward for cruelty. Other chapters to check: why people mock others, what bystanders can do, what protects people who were bullied (one good friend, a trusted adult), why money is the wrong scoreboard. End warm: your life is not decided by them. If it is happening now: tell an adult you trust, it is not your fault. Never say or suggest that victims are doomed; no revenge, no insults about poor people, no violence shown. Thumbnail and title must be a question, not a false promise.
 
@@ -51,3 +58,9 @@ The Mind Swirl guy is the one with the crush, the one who meets his old bully, t
 
 ## Working example
 long/001/ holds the full code of the crush video: script.py (lines), tts.py (voices), film.py (scenes, characters, sets, captions), music.py (score and effects). Reuse its parts (hall, cafe, lab, brain room, street, Maya, Leo, brain workers, cam, big, say), but write new scenes and new jokes. It ran 5:42; the next ones should be longer only if the story needs it. Paths to the voice model and mind.py must be adapted. Render in 4 parts, two at a time.
+
+## Lessons from short animated films that did well
+- Turn a feeling into a character or object (Motivation as a guest, a comment that grows, a rope he cannot let go). One big picture idea per video.
+- Titles of 2-7 plain words. Thumbnail: one face with a strong feeling, one object, up to 3 words.
+- At least one stretch of 15-20 s without narrator, told by picture, music and sound only.
+- Our own line: warm, funny and honest. No "X is killing you", no shame, no sexual topics. Do not copy other channels' titles, scenes or look.
