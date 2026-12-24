@@ -26,3 +26,9 @@ Work on branch `videos`. `scripts/` holds the code of video 1: use it as the bas
 - The first spoken line and picture must raise a question within 2 seconds. No greeting, no intro.
 - Aim for 25-40 s. Something new on screen every 2-3 s. Cut every sentence that adds nothing.
 - End with a question worth answering in the comments, or a last line that leads back into the first.
+
+## Two kinds of Shorts (test which one works better)
+- 13:00: a mind trick. 17:00: a relatable moment about friends, family or school, where viewers think "that's us" and send it to someone.
+- Relatable title pattern: name one small, oddly specific everyday moment, then promise a meaning. Warm and funny, ending on a kind point.
+- Do not overclaim: say what the study found, not "this proves they are a true friend".
+- Other channels may inspire a theme only. Never copy their titles, scripts, jokes, characters or look (for example glowing blue figures on black). Keep the Mind Swirl style.
