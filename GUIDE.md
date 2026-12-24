@@ -72,3 +72,7 @@ Work on branch `videos`. `scripts/` holds the code of video 1: use it as the bas
 - Build running stories: returning side characters, part 2 of videos that do well (a new script, not a repeat).
 - About every third Short leads into the newest long video: its own complete little story, plus one spoken line naming the long video. Say "on the channel", because links in Shorts descriptions cannot be tapped.
 - In the final message, tell the owner when a Short fits a long video, so he can set it as "Related video" in YouTube Studio.
+
+## Windsor.ai upload limit (applies to Shorts and long videos)
+- On the trial plan Windsor.ai accepts 1 YouTube upload a day; the count resets at midnight Pacific time, about 10:00 in Sofia. Paid plans allow more.
+- If an upload is refused because of this limit, do not try again, use another account or look for a way around it. Finish the video, push it, add its row to POSTED.md or LONG_POSTED.md with "handed to owner" instead of a link, and send the owner the video file and thumbnail with SendUserFile, plus title, description, tags and the planned time ready to paste, so he can upload it himself in the YouTube app.
