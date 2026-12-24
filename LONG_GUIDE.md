@@ -9,3 +9,11 @@ Setup, voices, sources, own-material rule and safety limits: as in GUIDE.md. Wor
 - Render one file per chapter with the same encoder settings, each in its own command under 9 minutes, then join with the concat demuxer. Commit the script early, so work is not lost.
 - Thumbnail 1280x720 PNG or JPG under 2 MB: one face, one object, 2-4 huge words, readable at phone size.
 - Check stills of every scene before rendering; after joining check length, sound level, sync at the start of each chapter, and a contact sheet.
+
+## Planned questions, in this order (confirm every effect; change a chapter if the evidence is weak)
+1. Why you say yes when you want to say no - one day in which everyone wants something from you: foot-in-the-door, reciprocity, conformity (Asch), guilt, how to say no kindly.
+2. Why some friendships last forever - two kids from first meeting to grown-ups: mere exposure, hours together (Hall), self-disclosure, shared laughter, reaching out again.
+3. How shops trick your brain - one trip for milk that ends with a full cart: anchoring, prices ending in 9, free samples, scarcity, defaults.
+4. Why you replay embarrassing moments at night - the thing you said in class: spotlight effect, rumination, liking gap, what helps.
+5. Can you trust your memory? - viewer plays along with a small crime story: false memories, misinformation effect (Loftus), change blindness.
+6. Why nobody helped - a crowded street: bystander effect, what the newer studies and the corrected Kitty Genovese story say, how to ask for help.
