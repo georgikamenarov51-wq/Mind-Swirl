@@ -55,3 +55,13 @@ Work on branch `videos`. `scripts/` holds the code of video 1: use it as the bas
 - Keep the promise: the hook must be true and answered. Tease the answer once in the middle and give it in the last quarter.
 - Long videos: same first second, then within 15 s show what is at stake and one glimpse of the best later moment. Each chapter ends with a reason to stay for the next.
 - Check stills at 0.0, 0.5, 1.0 and 2.0 s. If a stranger with no sound would not know what is happening or not want to know more, redo the opening.
+
+## Thumbnails and covers (example: long/crush-thumbnail.png, code scripts/thumb_crush.py)
+- One idea, understood in one second at 200 px wide. Test it at that size next to a dark and a light background.
+- The Mind Swirl guy large (30-50% of the picture) with one strong emotion, looking at the thing that matters. One other person or object, no more.
+- 2-4 words, huge, thick dark outline, one word or box in a contrast colour. Do not repeat the title: picture and title together raise the question.
+- Bright saturated background with light behind him; background colour differs from the last 3. Nothing important in the bottom right corner (video length is shown there).
+- Make 3 different concepts, compare them small, keep the clearest.
+- Honest: the video must show or answer what the picture promises. No fake numbers, fake people, red arrows at nothing, or sexual hints.
+- Shorts: people mostly swipe, so the first second matters more; still make the cover frame, with words inside the middle 80% of the height.
+- Learn: Windsor has no click rate for thumbnails. If the owner sends click-through numbers, note the lesson here in one line without the private figures.
