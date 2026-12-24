@@ -77,7 +77,20 @@ def scene(c,i,t):
         rays(c,"2ED6A1","0B4B4F",t); hero(c,310,1400,1.1,t,1,mood="happy",pose="wave"); leo(c,790,1400,1.12,t,-1,mood="happy",pose="wave"); 
         text(c,"SEND THIS",540,330,190,WH,"Anton",ol=14,sc=back(u/.2)); text(c,"TO YOUR 200",540,540,160,YOU,"Anton",ol=14,sc=back((u-.5)/.2) if u>.5 else .001)
 def cover(c):
-    rays(c,"FF6FA5","5A1550",.4); hero(c,300,1770,1.75,1.1,1,mood="sad"); leo(c,810,1780,1.75,1.1,-1,mood="happy",pose="idle"); text(c,"200 HOURS",540,400,250,YOU,"Anton",ol=20,rot=-.04,sc=.94); text(c,"UNTIL BEST FRIENDS",540,590,120,WH,"Anton",ol=16)
+    # top: strangers, cold and far apart. bottom: best friends, warm and close
+    M=930
+    c.save(); c.rectangle(0,0,W,M); c.clip(); g=C.LinearGradient(0,0,0,M); g.add_color_stop_rgb(0,*hx("5F7391")); g.add_color_stop_rgb(1,*hx("2C3A57")); c.set_source(g); c.paint()
+    hero(c,170,1190,1.25,1.1,-1,mood="sad",pose="cross"); leo(c,915,1200,1.25,1.1,1,mood="n",pose="cross"); text(c,"...",540,800,150,WH,"Anton",ol=12); c.restore()
+    c.save(); c.rectangle(0,M,W,H-M); c.clip(); g=C.RadialGradient(540,1450,60,540,1450,1000); g.add_color_stop_rgb(0,*hx("FFE14D")); g.add_color_stop_rgb(1,*hx("FF5A3C")); c.set_source(g); c.paint()
+    for k in range(16):
+        q=k*math.pi/8; c.move_to(540,1450); c.line_to(540+1600*math.cos(q),1450+1600*math.sin(q)); c.line_to(540+1600*math.cos(q+.18),1450+1600*math.sin(q+.18)); c.close_path(); c.set_source_rgba(1,1,1,.16); c.fill()
+    leo(c,740,2270,1.72,1.1,-1,mood="happy"); hero(c,345,2260,1.72,1.1,1,mood="happy")
+    # arms round each other's shoulders
+    seg(c,[(600,1650),(420,1590),(215,1660)],74,tuple(min(1,v*1.1) for v in LEO)); seg(c,[(480,1700),(700,1650),(850,1705)],74,hx("FFDC44"))
+    c.restore()
+    box(c,0,M-11,W,22,0,WH)
+    text(c,"HOUR 1",540,330,230,WH,"Anton",ol=20,rot=-.03)
+    c.save(); c.translate(540,1090); c.rotate(-.03); box(c,-450,-150,900,250,40,LINE); text(c,"HOUR 200",0,68,220,YOU,"Anton"); c.restore()
 KEY={"200":GRN,"50":YOU,"90":YOU,"best":YOU,"banana":YOU,"steve":RED,"soup":YOU,"luck":RED,"joking":GRN,"stranger":SKY}; CAP=[]
 for s in SG:
     g=[];cur=[]
@@ -114,7 +127,10 @@ def audio():
     for k,x in enumerate((72,76,79,84)): add(fx,at("g1")+1.7+k*.09,e["piano"](x,.7),.09)
     add(fx,at("h")+1.4,thud,.4)
     v,_=sf.read("voice.wav"); n=int((T+.45)*sr); v=np.pad(v,(0,n))[:n]; env=np.sqrt(e["fftconvolve"](v**2,np.ones(int(sr*.25))/int(sr*.25),'same').clip(0)); o=v+M[:n]*(1-.45*np.minimum(1,env/.05))*.85+fx[:n]; o[-int(sr*.4):]*=np.linspace(1,0,int(sr*.4)); o=np.tanh(o*1.5); sf.write("mix.wav",o/abs(o).max()*.9,sr)
-if argv[1]=="stills":
+if argv[1]=="cover":
+    f=C.ImageSurface(C.FORMAT_RGB24,W,H); cover(C.Context(f)); a=np.frombuffer(f.get_data(),np.uint8).reshape(H,W,4)[:,:,:3]; cv2.imwrite("Thumbnail - Hour 1 vs Hour 200.png",a)
+    p=np.full((1000,760,3),25,np.uint8); p[20:980,20:560]=cv2.resize(a,(540,960),interpolation=3); p[20:270,590:731]=cv2.resize(a,(141,250),interpolation=3); cv2.imwrite("cv.jpg",p)
+elif argv[1]=="stills":
     ts=[0,1.2,3.2]+[ST[k]+(EN[k]-ST[k])*.75 for k in range(1,len(ST))]+[at("g1")-.7,T]; im=[cv2.resize(draw(x),(270,480),interpolation=cv2.INTER_AREA) for x in ts]
     while len(im)%7: im.append(np.zeros_like(im[0]))
     cv2.imwrite("s.jpg",cv2.cvtColor(np.vstack([np.hstack(im[k:k+7]) for k in range(0,len(im),7)]),cv2.COLOR_RGB2BGR))

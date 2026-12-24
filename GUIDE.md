@@ -81,3 +81,4 @@ Work on branch `videos`. `scripts/` holds the code of video 1: use it as the bas
 - Windsor.ai's single daily upload goes to the long video on days that have one (Wednesday, Saturday, 3 January 2027). On other days the 13:00 Short uses it.
 - All other Shorts are handed to the owner with SendUserFile plus title, description and tags to copy. He posts them himself.
 - When a long video runs, the upload must happen after 10:05 Sofia time, when the count has reset.
+- Good cover pattern: before / after in two halves with the same two characters (see `cover` in scripts/002/short2.py). Use it now and then, not every time.
