@@ -1,0 +1,11 @@
+# How to make a Mind Swirl long video
+Setup, voices, sources, own-material rule and safety limits: as in GUIDE.md. Work on branch `videos`.
+
+- Format: 1920x1080, 30 fps, 6-9 minutes. Keep the file under 95 MB (raise -crf if needed): GitHub and Windsor.ai both stop at 100 MB.
+- Topic: one big question with 4-6 connected, well-supported effects, for example "Why you say yes when you mean no". Not a list of old Shorts glued together: new script, new scenes. An effect used in a Short may return only with a deeper story, more detail or a counterexample.
+- Script, 900-1300 words: open with a scene and a question in the first 15 seconds; one main character whose story runs through the whole video; each chapter = situation, effect, the real experiment (who, what, result), limits of the evidence, how to use it fairly or resist it; an ending that answers the opening question. Say clearly when a finding is debated. No padding or repeated sentences.
+- Picture: a new place or visual idea per chapter, at least 12 different scenes, something changing every 3-5 seconds. Draw charts for real numbers only. Smaller captions near y=980. Chapter title cards.
+- Sound: narrator plus character voices; quiet original music that changes with each chapter.
+- Render one file per chapter with the same encoder settings, each in its own command under 9 minutes, then join with the concat demuxer. Commit the script early, so work is not lost.
+- Thumbnail 1280x720 PNG or JPG under 2 MB: one face, one object, 2-4 huge words, readable at phone size.
+- Check stills of every scene before rendering; after joining check length, sound level, sync at the start of each chapter, and a contact sheet.
