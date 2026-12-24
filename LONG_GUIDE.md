@@ -64,3 +64,6 @@ long/001/ holds the full code of the crush video: script.py (lines), tts.py (voi
 - Titles of 2-7 plain words. Thumbnail: one face with a strong feeling, one object, up to 3 words.
 - At least one stretch of 15-20 s without narrator, told by picture, music and sound only.
 - Our own line: warm, funny and honest. No "X is killing you", no shame, no sexual topics. Do not copy other channels' titles, scenes or look.
+
+## 3D style (long/002-3d)
+Code of the first 3D film: kit.js (toy characters, materials, lights, three.js), film.js (sets and shots), shoot.py (browser filming), comp.py (glow, titles, captions, rendering in parts), music.py, thumb.py. Needs `npm i three`, with three.module.js, three.core.js, RoomEnvironment.js and RoundedBoxGeometry.js copied next to kit.js and their imports changed to './three.module.js'. It rendered 3:12 at 24 fps in about 25 minutes with two processes. Use it only when the owner asks for 3D.
