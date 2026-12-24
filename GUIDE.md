@@ -1,0 +1,16 @@
+# How to make a Mind Swirl Short
+Work on branch `videos`. `scripts/` holds the code of video 1: use it as the base for characters, room, bubbles, captions and sound.
+
+## Setup
+- `pip install --break-system-packages kokoro-onnx soundfile cairocffi opencv-python-headless`
+- Put `kokoro-v1.0.onnx` and `voices-v1.0.bin` in `models/`, from https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/
+- Fonts: Anton, Poppins Bold.
+
+## Each video
+1. Read POSTED.md. Pick a psychology trick that is not there. Confirm it by web search in a real study; prefer replicated findings. Skip it if the evidence is weak.
+2. Write an original 30-50 s script: hook, a small everyday story with dialogue (You + another person), the name of the effect, the real study, how to spot or resist it, a short call to follow. Exact numbers only if a source gives them. No advice for hurting, threatening, isolating, seducing or scamming people; keep it fine for teenagers.
+3. Voices: am_michael narrator, am_puck You, others for other people. `tts.py` writes voice.wav and tl.json; run it from the working folder.
+4. New scenes every time: change place, second character, colours, props and camera. Do not just swap the text. You = yellow with red cap.
+5. 1080x1920, 30 fps, captions near y=1545. Cover picture (words of 2-5, big) as the last 14 frames, as in mind.py.
+6. Before rendering, look at a contact sheet of stills: no overlaps, cut-off text or wrong numbers. After rendering, check length, sound and a few frames.
+7. Only own drawings, music and AI voices. No clips, songs, logos or characters of others.

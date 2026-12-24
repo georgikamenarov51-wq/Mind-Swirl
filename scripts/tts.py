@@ -1,6 +1,6 @@
 import json,numpy as np,soundfile as sf
 from kokoro_onnx import Kokoro
-k=Kokoro("../short/kokoro-v1.0.onnx","../short/voices-v1.0.bin")
+k=Kokoro("models/kokoro-v1.0.onnx","models/voices-v1.0.bin")
 S=[("N","This trick makes people say yes, even when they want to say no.",None),
 ("N","Let's say you want twenty dollars from your dad.","Let's say you want $20 from your dad."),
 ("Y","Dad, can I have twenty dollars?","Dad, can I have $20?"),("D","No.",None),
