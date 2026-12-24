@@ -76,3 +76,8 @@ Work on branch `videos`. `scripts/` holds the code of video 1: use it as the bas
 ## Windsor.ai upload limit (applies to Shorts and long videos)
 - On the trial plan Windsor.ai accepts 1 YouTube upload a day; the count resets at midnight Pacific time, about 10:00 in Sofia. Paid plans allow more.
 - If an upload is refused because of this limit, do not try again, use another account or look for a way around it. Finish the video, push it, add its row to POSTED.md or LONG_POSTED.md with "handed to owner" instead of a link, and send the owner the video file and thumbnail with SendUserFile, plus title, description, tags and the planned time ready to paste, so he can upload it himself in the YouTube app.
+
+## Who posts what (the owner's decision, 24 December 2026)
+- Windsor.ai's single daily upload goes to the long video on days that have one (Wednesday, Saturday, 3 January 2027). On other days the 13:00 Short uses it.
+- All other Shorts are handed to the owner with SendUserFile plus title, description and tags to copy. He posts them himself.
+- When a long video runs, the upload must happen after 10:05 Sofia time, when the count has reset.
