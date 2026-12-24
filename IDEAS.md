@@ -40,3 +40,13 @@ Pattern: name something people feel bad about, then show the friendlier true rea
 - N6. "The song in your head has a cure" - brain workers cannot stop the record. Chewing gum and earworms, Beaman et al. 2015.
 - N7. "You walked in and forgot why" - doorway effect, Radvansky 2011; later studies are mixed, so say so.
 - N8. "School starts before your brain does" - teenage body clocks run later. Carskadon.
+
+# "If this is you" ideas (viewers recognise themselves; confirm each study first)
+Pattern: the title picks one kind of viewer ("If you..."), the video gives a true and friendly reason. Never claim that colours, names, birth months or star signs reveal a personality: that is not supported. No diagnosis, no "all women / all men".
+- P1. "If purple is your favorite color, this is you" - reads out a perfect personality... then the twist: green, red and blue got the very same text. Barnum effect, Forer 1949. The title must be answered by the twist; description says so.
+- P2. "If your name starts with M, you secretly like M" - people prefer the letters of their own name. Name-letter effect, Nuttin 1985.
+- P3. "If you talk to yourself, watch this" - saying a thing's name can help you find it. Lupyan & Swingley 2012.
+- P4. "If you think nobody looks at you" - we notice others and forget they notice us too. Invisibility cloak illusion, Boothby 2017. Contrast with the spotlight effect.
+- P5. "If you always sit in the same seat" - nobody assigned it, yet a stranger in it feels like a crime. Costa 2012.
+- P6. "If you cry when you're happy" - Aragon et al. 2015.
+- P7. "If you're reading this in a voice" - whose voice is it? Inner speech; check a good source.

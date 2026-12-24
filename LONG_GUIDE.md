@@ -22,6 +22,8 @@ Setup, voices, sources, own-material rule and safety limits: as in GUIDE.md. Wor
 
 7. You're not lazy: why you can't start - one evening, one homework page, everything else suddenly interesting. Procrastination and feelings, tiny first steps, planning fallacy, phone nearby, being kind to yourself (Wohl 2010). Good candidate to move up if an N1 Short does well.
 
+8. Why horoscopes feel so true - the Mind Swirl guy opens a fortune tent and everyone says "that's so me". Barnum effect (Forer 1949), confirmation bias, why it feels good, a viewer test with one text for all. Friendly to people who enjoy horoscopes; never mock them.
+
 ## Fixed date: Sunday 3 January 2027 only (extra video; skip it in the normal order)
 B. What really happens to the kids who made fun of you? - You meet your old bully years later. Open with what we all hope ("they'll end up poor"), then the honest surprise. Do not claim that bullies end up poor: Del Bono et al. 2024 (Essex, about 7,000 people born 1970) linked conduct problems at 10, bullying included, to nearly 4% higher pay at 46; Wolke et al. 2013 found pure bullies not worse off after adjusting for background, while victims and those who were both had higher risks. Explain: correlation, small effect, average, not a reward for cruelty. Other chapters to check: why people mock others, what bystanders can do, what protects people who were bullied (one good friend, a trusted adult), why money is the wrong scoreboard. End warm: your life is not decided by them. If it is happening now: tell an adult you trust, it is not your fault. Never say or suggest that victims are doomed; no revenge, no insults about poor people, no violence shown. Thumbnail and title must be a question, not a false promise.
 
