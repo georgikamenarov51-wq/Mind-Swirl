@@ -12,6 +12,8 @@
 
 - F9. "Your crush likes this more than looks" - asking follow-up questions. Huang et al. 2017. Use it after the long crush video is out and point to that video.
 
+- F10. "Why the class troublemaker might earn more than you" - the rule-breaking twist, with its limits. Spengler 2015. Use after the long video about students is out.
+
 # Mind trick ideas (use for the 13:00 Short)
 1. Anchoring - "The first number you hear controls you": a friend sells you a used phone. Many Labs 2013.
 2. Spotlight effect - "Nobody noticed. I can prove it.": you trip in the school hallway. Gilovich 2000.
