@@ -46,3 +46,12 @@ Work on branch `videos`. `scripts/` holds the code of video 1: use it as the bas
 - The swirl shows his mood: slow = calm, fast = panic, stops = shock.
 - Nobody else has a swirl or is yellow. In "Inside your head" the workers live inside his swirl.
 - He can be wrong and embarrassed, but is never cruel. Never give him the owner's real name, face or private details.
+
+## The first second (required in every Short and long video; do not upload without it)
+- Frame 1 already shows action: the Mind Swirl guy mid-problem, big and readable, no fade-in, logo, title card or empty room.
+- The voice starts within 0.15 s. The first 3-5 words carry the hook. A sound hit lands on frame 1, and 2-4 huge words are on screen.
+- The full hook is over by 3 s and opens a question that only the end of the video answers.
+- Write 5 hooks, pick the strongest, and use a different type from the last 3 videos: (a) shocking but true result, (b) "you do this too", (c) a mistake about to happen, (d) a test for the viewer, (e) the end of the story first, (f) a secret someone keeps from him.
+- Keep the promise: the hook must be true and answered. Tease the answer once in the middle and give it in the last quarter.
+- Long videos: same first second, then within 15 s show what is at stake and one glimpse of the best later moment. Each chapter ends with a reason to stay for the next.
+- Check stills at 0.0, 0.5, 1.0 and 2.0 s. If a stranger with no sound would not know what is happening or not want to know more, redo the opening.
