@@ -1,5 +1,4 @@
 # NEXT UP (use in this order unless the owner asks for something else; remove when done)
-1. 25 Dec 13:00 - P1 "If purple is your favorite color, this is you" (Barnum twist)
 2. 25 Dec 17:00 - U1 "Your friend knows you better than you do"
 3. 26 Dec 13:00 - N2 "Nobody understood the lesson. Nobody said it."
 4. 26 Dec 17:00 - U3 "The last hangout"
@@ -53,7 +52,6 @@ Pattern: name something people feel bad about, then show the friendlier true rea
 
 # "If this is you" ideas (viewers recognise themselves; confirm each study first)
 Pattern: the title picks one kind of viewer ("If you..."), the video gives a true and friendly reason. Never claim that colours, names, birth months or star signs reveal a personality: that is not supported. No diagnosis, no "all women / all men".
-- P1. "If purple is your favorite color, this is you" - reads out a perfect personality... then the twist: green, red and blue got the very same text. Barnum effect, Forer 1949. The title must be answered by the twist; description says so.
 - P2. "If your name starts with M, you secretly like M" - people prefer the letters of their own name. Name-letter effect, Nuttin 1985.
 - P3. "If you talk to yourself, watch this" - saying a thing's name can help you find it. Lupyan & Swingley 2012.
 - P4. "If you think nobody looks at you" - we notice others and forget they notice us too. Invisibility cloak illusion, Boothby 2017. Contrast with the spotlight effect.
