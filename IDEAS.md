@@ -1,5 +1,4 @@
 # NEXT UP (use in this order unless the owner asks for something else; remove when done)
-2. 25 Dec 17:00 - U1 "Your friend knows you better than you do"
 3. 26 Dec 13:00 - N2 "Nobody understood the lesson. Nobody said it."
 4. 26 Dec 17:00 - U3 "The last hangout"
 5. 27 Dec 13:00 - anchoring, the used phone
@@ -60,7 +59,6 @@ Pattern: the title picks one kind of viewer ("If you..."), the video gives a tru
 - P7. "If you're reading this in a voice" - whose voice is it? Inner speech; check a good source.
 
 # Friendship, part 2 (confirm each study first; everyday words in titles, never study terms)
-- U1. "Your friend knows you better than you do" - a quiz about him; his friend wins. Friends can judge some of our traits better than we can. Vazire 2010.
 - U2. "Your brains start to match" - two friends watch the same film, their brains react alike. Parkinson et al. 2018. It does not show which came first.
 - U3. "The last hangout" - nobody knew it was the last one. Many friends are replaced within about seven years, Mollenhorst 2009. End warm: send one message today.
 - U4. "Your friend is your brain's backup" - he remembers names, you remember places. Transactive memory, Wegner.
