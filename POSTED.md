@@ -6,3 +6,4 @@
 | 3 | 2026-12-25 | Barnum effect | A color machine reads your purple soul, then Mia picks green and gets the same card | Forer 1949 | https://www.youtube.com/watch?v=d-_w-vsOShI |
 | 4 | 2026-12-25 | Friends see some things in you better than you do | You lose a TV quiz about yourself to your best friend | Vazire 2010 | handed to owner |
 | 5 | 2026-12-26 | Pluralistic ignorance: everyone is lost, everyone thinks they are the only one | A class nods at "fish times triangle is seven" until you raise your hand | Miller & McFarland 1987 | handed to owner |
+| 6 | 2026-12-26 | The last hangout: about half of our circle changes in seven years, and a small hello is welcome | Nico forgets his walkie-talkie, says "see you tomorrow", and it takes seven years | Mollenhorst 2009; Liu et al. 2022 | handed to owner |

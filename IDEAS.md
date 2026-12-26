@@ -1,5 +1,4 @@
 # NEXT UP (use in this order unless the owner asks for something else; remove when done)
-4. 26 Dec 17:00 - U3 "The last hangout"
 5. 27 Dec 13:00 - anchoring, the used phone
 6. 27 Dec 17:00 - F9 "Your crush likes this more than looks" (leads to the crush video)
 7. 28 Dec 13:00 - N1 "You're not lazy. You're avoiding a feeling."
@@ -10,7 +9,6 @@
 # Relatable friendship ideas (use for the 17:00 Short; confirm each study first)
 - F1. "How many hours until you're best friends?" - counter over two people's days together. Hall 2018.
 - F2. "If your friend remembers tiny things about you" - the snack, the dog's name, the bad day. Research on feeling understood (Reis).
-- F3. "If you think your text would annoy them" - the unsent message; people underrate how much it is appreciated. Liu et al. 2022.
 - F4. "If you two laugh at the same second" - shared laughter and closeness. Kurtz & Algoe 2015.
 - F5. "If you and your friend have your own language" - inside words nobody else gets. Look for a solid study; Ireland 2011 is about matching style.
 - F6. "If you survived something awful together" - worst school trip ever. Shared pain, Bastian 2014.
@@ -58,7 +56,6 @@ Pattern: the title picks one kind of viewer ("If you..."), the video gives a tru
 
 # Friendship, part 2 (confirm each study first; everyday words in titles, never study terms)
 - U2. "Your brains start to match" - two friends watch the same film, their brains react alike. Parkinson et al. 2018. It does not show which came first.
-- U3. "The last hangout" - nobody knew it was the last one. Many friends are replaced within about seven years, Mollenhorst 2009. End warm: send one message today.
 - U4. "Your friend is your brain's backup" - he remembers names, you remember places. Transactive memory, Wegner.
 - U5. "Why you start talking like your best friend" - same laugh, same walk. Chartrand & Bargh 1999.
 - U6. "Food tastes stronger with a friend" - shared experiences feel more intense, good or bad. Boothby et al. 2014.
