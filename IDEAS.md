@@ -1,5 +1,4 @@
 # NEXT UP (use in this order unless the owner asks for something else; remove when done)
-3. 26 Dec 13:00 - N2 "Nobody understood the lesson. Nobody said it."
 4. 26 Dec 17:00 - U3 "The last hangout"
 5. 27 Dec 13:00 - anchoring, the used phone
 6. 27 Dec 17:00 - F9 "Your crush likes this more than looks" (leads to the crush video)
@@ -41,7 +40,6 @@
 # "It's not just you" ideas (kind surprises; for either slot; confirm each study first)
 Pattern: name something people feel bad about, then show the friendlier true reason. Never "you will get rich", no invented promises, and no diagnosis.
 - N1. "You're not lazy. You're avoiding a feeling." - the homework monster under the desk. Procrastination as mood repair, Sirois & Pychyl 2013. End with one tiny first step.
-- N2. "Nobody understood the lesson. Nobody said it." - a whole class nodding in panic. Pluralistic ignorance, Miller & McFarland 1987.
 - N3. "Why you laugh when you're in trouble" - the Mind Swirl guy, a serious teacher, a very bad moment. Aragon et al. 2015 is related; check what is really known.
 - N4. "You felt your phone buzz. It didn't." - phantom vibrations. Drouin et al. 2012.
 - N5. "You remember his dog, not his name" - why names slip away. Baker/baker paradox, McWeeny et al. 1987.
