@@ -1,5 +1,4 @@
 # NEXT UP (use in this order unless the owner asks for something else; remove when done)
-5. 27 Dec 13:00 - anchoring, the used phone
 6. 27 Dec 17:00 - F9 "Your crush likes this more than looks" (leads to the crush video)
 7. 28 Dec 13:00 - N1 "You're not lazy. You're avoiding a feeling."
 8. 28 Dec 17:00 - U2 "Your brains start to match"
@@ -20,7 +19,6 @@
 - F10. "Why the class troublemaker might earn more than you" - the rule-breaking twist, with its limits. Spengler 2015. Use after the long video about students is out.
 
 # Mind trick ideas (use for the 13:00 Short)
-1. Anchoring - "The first number you hear controls you": a friend sells you a used phone. Many Labs 2013.
 2. Spotlight effect - "Nobody noticed. I can prove it.": you trip in the school hallway. Gilovich 2000.
 3. Foot-in-the-door - "Never agree to this tiny favor": a classmate asks for a pencil, then your homework. Freedman & Fraser 1966.
 5. Illusory truth - "Hear a lie three times and...": a rumor goes round the class.
