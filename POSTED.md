@@ -7,3 +7,4 @@
 | 4 | 2026-12-25 | Friends see some things in you better than you do | You lose a TV quiz about yourself to your best friend | Vazire 2010 | handed to owner |
 | 5 | 2026-12-26 | Pluralistic ignorance: everyone is lost, everyone thinks they are the only one | A class nods at "fish times triangle is seven" until you raise your hand | Miller & McFarland 1987 | handed to owner |
 | 6 | 2026-12-26 | The last hangout: about half of our circle changes in seven years, and a small hello is welcome | Nico forgets his walkie-talkie, says "see you tomorrow", and it takes seven years | Mollenhorst 2009; Liu et al. 2022 | handed to owner |
+| 7 | 2026-12-27 | Anchoring: the first number pulls you toward it | Vic asks $200 for a cracked phone, you planned $80 and "win" at $120; next time you write your price first | Klein et al. 2014 (Many Labs); Galinsky & Mussweiler 2001 | https://www.youtube.com/watch?v=XbSI2Ht_yIM |
