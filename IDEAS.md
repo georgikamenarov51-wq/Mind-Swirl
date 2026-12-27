@@ -1,5 +1,4 @@
 # NEXT UP (use in this order unless the owner asks for something else; remove when done)
-6. 27 Dec 17:00 - F9 "Your crush likes this more than looks" (leads to the crush video)
 7. 28 Dec 13:00 - N1 "You're not lazy. You're avoiding a feeling."
 8. 28 Dec 17:00 - U2 "Your brains start to match"
 
@@ -14,7 +13,6 @@
 - F7. "If you told them your most embarrassing secret" - self-disclosure. Aron 1997.
 - F8. "They like you more than you think" - liking gap. Boothby 2018.
 
-- F9. "Your crush likes this more than looks" - asking follow-up questions. Huang et al. 2017. Use it after the long crush video is out and point to that video.
 
 - F10. "Why the class troublemaker might earn more than you" - the rule-breaking twist, with its limits. Spengler 2015. Use after the long video about students is out.
 
