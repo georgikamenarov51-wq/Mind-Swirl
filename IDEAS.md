@@ -1,5 +1,4 @@
 # NEXT UP (use in this order unless the owner asks for something else; remove when done)
-8. 28 Dec 17:00 - U2 "Your brains start to match"
 
 # All ideas: check each one in a real study before use; drop it if the evidence is weak
 
@@ -49,7 +48,6 @@ Pattern: the title picks one kind of viewer ("If you..."), the video gives a tru
 - P7. "If you're reading this in a voice" - whose voice is it? Inner speech; check a good source.
 
 # Friendship, part 2 (confirm each study first; everyday words in titles, never study terms)
-- U2. "Your brains start to match" - two friends watch the same film, their brains react alike. Parkinson et al. 2018. It does not show which came first.
 - U4. "Your friend is your brain's backup" - he remembers names, you remember places. Transactive memory, Wegner.
 - U5. "Why you start talking like your best friend" - same laugh, same walk. Chartrand & Bargh 1999.
 - U6. "Food tastes stronger with a friend" - shared experiences feel more intense, good or bad. Boothby et al. 2014.
