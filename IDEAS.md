@@ -1,5 +1,4 @@
 # NEXT UP (use in this order unless the owner asks for something else; remove when done)
-7. 28 Dec 13:00 - N1 "You're not lazy. You're avoiding a feeling."
 8. 28 Dec 17:00 - U2 "Your brains start to match"
 
 # All ideas: check each one in a real study before use; drop it if the evidence is weak
@@ -33,7 +32,6 @@
 
 # "It's not just you" ideas (kind surprises; for either slot; confirm each study first)
 Pattern: name something people feel bad about, then show the friendlier true reason. Never "you will get rich", no invented promises, and no diagnosis.
-- N1. "You're not lazy. You're avoiding a feeling." - the homework monster under the desk. Procrastination as mood repair, Sirois & Pychyl 2013. End with one tiny first step.
 - N3. "Why you laugh when you're in trouble" - the Mind Swirl guy, a serious teacher, a very bad moment. Aragon et al. 2015 is related; check what is really known.
 - N4. "You felt your phone buzz. It didn't." - phantom vibrations. Drouin et al. 2012.
 - N5. "You remember his dog, not his name" - why names slip away. Baker/baker paradox, McWeeny et al. 1987.
