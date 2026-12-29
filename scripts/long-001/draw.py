@@ -74,7 +74,7 @@ LEAD=[None]+[ranking(k)[0] for k in range(1,8)]
 CHAMP=LEAD[7]
 # ---- live ranks ----
 def liverank(k,i):
-    r=D[k]; i=min(i,len(r['frames'])-1); pos,ex=r['frames'][i]; t=i/30; val={}
+    r=D[k]; i=min(i,len(r['frames'])-1); pos,ex=r['frames'][i]; t=i/30+1e-4; val={}
     if t>=r['T']-1e-6: base=r['order']
     else: base=None
     if k in(0,3):
@@ -197,7 +197,7 @@ def grid_bg(c,k,cx,cy,z):
     for a in range(-1,14):
         for b in range(-1,9): c.drawCircle(ox+a*s+(75 if b%2 else 0),oy+b*s,16,P(col))
 def world(c,k,i,cam=None,alpha=1,popin=None,hud=True,crowns=True):
-    r=D[k]; i=max(0,min(i,len(r['frames'])-1)); pos,ex=r['frames'][i]; t=i/30; T=r['T']; x0,y0,z=cam or CAM[k][i]
+    r=D[k]; i=max(0,min(i,len(r['frames'])-1)); pos,ex=r['frames'][i]; t=i/30+1e-4; T=r['T']; x0,y0,z=cam or CAM[k][i]
     c.clear(BG[k]); grid_bg(c,k,x0,y0,z)
     sx=sy=0
     if k==5:
@@ -326,13 +326,14 @@ def hud(c,k,i,a=1):
         y=sum(RK[k][max(0,i-j)].index(n) for j in range(9))/9; yy=90+y*104; dead=val[n]=='out'
         shape(c,n,X+104,yy+(6 if n==LEAD[k] else 0),None,.56,grey=dead,cr=n==LEAD[k] and not dead); text(c,val[n],X+152,yy+13,30,RED if dead else INK,PO,'l')
     for j in range(6): text(c,str(j+1),X+36,106+j*104,38,INK if j else RED)
+    if k==6: box(c,X,722,284,150,rgb(255,112,30),34); text(c,'Lava',X+142,786,54,WHITE,out=INK); text(c,f"{max(0,-D[6]['frames'][i][1][0]/100):.0f} m high",X+142,842,38,WHITE,out=INK)
     c.restore()
 def result(c,k,u):
     r=D[k]; n=r['order'][0]; m=EV[k][2]; z=back(u/.3)
     c.save(); pop(c,CX,900,max(.01,z)); box(c,-650,-190,1300,320,r=44); text(c,f'{CAP(n)} wins {nm_low(k)}',0,-98,74,C[n])
     for j,n in enumerate(r['order']):
         q=back((u-.25-.08*j)/.3); x=-520+j*208
-        if q>.01: shape(c,n,x-40,30,None,.8*q,mood='win' if j==0 else 'ok'); text(c,f'+{PTS[j]*m}',x+16,48,44 if m==3 else 50,align='l'); 
+        if q>.01: shape(c,n,x-40,30,None,.8*q,mood='win' if j==0 else 'ok'); text(c,f'+{PTS[j]*m}',x+16,48,44 if m>1 else 50,align='l'); 
     c.restore()
 def nm_low(k): return ['the hill race','the push ring','the cannon','the drop','the paint war','the hot bomb','the lava tower'][k]
 IN,ST=3.4,3.8
@@ -368,7 +369,7 @@ def stand(c,k,u):
 IL=15.0
 def seg_intro(c,t):
     if t<3.4:   # a real moment from the last event, long before it is decided
-        i0=int(13*30); i=i0+int(t*30); a=CAM[6][i]; world(c,6,i,(a[0],a[1],a[2]),hud=False,crowns=False); q=back(t/.3) if t>0 else 0; q=max(q,.6)
+        fo=[e['t'] for e in D[6]['ev'] if e['kind']=='out'][0]; i0=int(4.2*30); assert fo>8; i=i0+int(t*30); a=CAM[6][i]; ys=[v[1] for v in D[6]['frames'][i][0].values()]; world(c,6,i,(-130/.8,sum(ys)/6-30,.8),hud=False,crowns=False); q=back(t/.3) if t>0 else 0; q=max(q,.6)
         c.save(); pop(c,W/2,200,q); w=tw('Who wins the Shape Games?',100)+110; box(c,-w/2,-105,w,170,r=70,lw=10); text(c,'Who wins the Shape Games?',0,16,100); c.restore()
         s='6 shapes. 7 events. 1 crown.'; z=back((t-.9)/.3)
         if z>.01: w=tw(s,64)+90; c.save(); pop(c,W/2,955,z); box(c,-w/2,-62,w,116,RED,58); text(c,s,0,20,64,WHITE); c.restore()
@@ -410,16 +411,22 @@ def seg_outro(c,t):
         z=back((t-1.6)/.35)
         if z>.01: s=f'{CAP(CHAMP)} is the champion!'; ww=tw(s,96)+110; c.save(); pop(c,W/2,130,z); box(c,-ww/2,-90,ww,160,r=80,lw=10); text(c,s,0,24,96,C[CHAMP]); c.restore(); confetti(c,t-1.4)
     elif t<14:
-        u=t-6.5; c.clear(PAPER); text(c,'Was it just luck?',W/2,130,96); text(c,f'We played the whole Games {N:,} times',W/2,200,50,face=PO)
+        u=t-6.5; c.clear(PAPER); [c.drawCircle(((a*150+u*30)%2100)-90,b*150+(75 if a%2 else 0),16,P(rgb(238,224,196))) for a in range(14) for b in range(8)]; text(c,'Was it just luck?',W/2,130,96); text(c,f'We played the whole Games {N:,} times',W/2,200,50,face=PO)
         O=sorted(NAMES,key=lambda n:-w[n]); mx=w[O[0]]/N
         for j,n in enumerate(O):
-            y=300+j*112; q=ease((u-.4-.15*j)/.8); L=1050*q*w[n]/N/mx; shape(c,n,330,y,None,.76,mood='win' if j==0 and u>1.8 else 'ok'); box(c,420,y-36,max(20,L),72,C[n],18,6); text(c,f'{100*q*w[n]/N:.1f}%',420+L+28,y+20,54,align='l')
+            y=300+j*112; q=ease((u-.4-.15*j)/.8); L=1050*q*w[n]/N/mx; shape(c,n,330,y-abs(math.sin(u*4+j*.8))*(16 if j==0 else 9),None,.76,mood='win' if j==0 and u>1.8 else 'ok',look=(300*math.sin(u*2+j),0)); box(c,420,y-36,max(20,L),72,C[n],18,6); text(c,f'{100*q*w[n]/N:.1f}%',420+L+28,y+20,54,align='l')
         text(c,'Share of championships won. Pure luck would be 16.7% each.',W/2,1010,42,face=PO)
     elif t<20.5:
-        u=t-14; c.clear(rgb(26,78,92)); text(c,'Who is the best at what?',W/2,140,92,WHITE); text(c,f'Most wins in {N:,} tries',W/2,205,46,WHITE,PO)
+        u=t-14; c.clear(rgb(26,78,92)); [c.drawCircle(((a*150+u*30)%2100)-90,b*150+(75 if a%2 else 0),16,P(rgb(34,92,107))) for a in range(14) for b in range(8)]; text(c,'Who is the best at what?',W/2,140,92,WHITE); text(c,f'Most wins in {N:,} tries',W/2,205,46,WHITE,PO)
         for j in range(7):
             n,v=ew[j].most_common(1)[0]; x=330+(j%4)*420+(210 if j>3 else 0); y=440+(j//4)*370; z=back((u-.3-.25*j)/.35)
-            if z>.01: c.save(); pop(c,x,y,z); box(c,-185,-150,370,320,r=34); text(c,EV[j][0],0,-92,46); shape(c,n,0,0,None,1.15,mood='win',look=(300*math.sin(u*3+j),0)); text(c,f'{CAP(n)} {100*v/N:.0f}%',0,130,44,C[n]); c.restore()
+            if z>.01:
+                c.save(); pop(c,x,y,z); box(c,-185,-150,370,320,r=34); text(c,EV[j][0],0,-92,46); 
+                if v>N/6+2.8*math.sqrt(N*5/36): shape(c,n,0,20-abs(math.sin(u*4+j))*12,None,.95,mood='win',look=(300*math.sin(u*3+j),0)); text(c,f'{CAP(n)} {100*v/N:.0f}%',0,134,42,C[n])
+                else:   # no shape is clearly better than chance here
+                    for a,q in enumerate(NAMES): shape(c,q,-100+100*(a%3),-30+82*(a//3),None,.5)
+                    text(c,'Pure luck',0,134,42,RED)
+                c.restore()
     else:
         u=t-20.5; c.clear(PAPER); [c.drawCircle(((a*150+u*30)%2100)-90,b*150+(75 if a%2 else 0),16,P(rgb(238,224,196))) for a in range(14) for b in range(8)]
         text(c,'Did yours win?',W/2,210,150,RED)
